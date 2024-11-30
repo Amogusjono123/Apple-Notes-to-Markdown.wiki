@@ -15,7 +15,7 @@ NTM is a lightweight macOS app built with AppleScript that allows users to expor
 ## Getting Started
 
 ### System Requirements
-- macOS High Sierra (10.13) or later.
+- macOS El Capitan (10.11) or later.
 - Access to the macOS Notes app.
 
 ### Installation
